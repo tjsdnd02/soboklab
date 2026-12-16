@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="description" content="모바일 게임 원키 슬래시의 개인정보처리방침과 데이터 삭제 요청 방법입니다." />
+  <meta name="description" content="모바일 게임 원키 슬래시의 개인정보처리방침과 계정, 데이터 삭제 방법입니다." />
   <title>원키 슬래시 개인정보처리방침</title>
   <link rel="stylesheet" href="style.css" />
   <link rel="icon" href="favicon.svg" type="image/svg+xml" />
@@ -37,6 +37,12 @@
       color: #1a56c4;
       text-decoration: underline;
       text-underline-offset: 3px;
+    }
+
+    .policy h3 {
+      margin: 28px 0 10px;
+      font-size: 1.08rem;
+      color: #202124;
     }
 
     .policy li {
@@ -121,8 +127,8 @@
 
     <h2>1. 모으는 정보</h2>
     <p>
-      게임은 이름, 전화번호, 이메일 같은 정보를 직접 묻거나 모으지 않습니다.
-      다만 아래 정보가 자동으로 만들어지거나 전달됩니다.
+      게임은 실명, 전화번호, 이메일 주소를 묻거나 모으지 않습니다.
+      게임에서 쓸 이름(닉네임)을 직접 정하고, 아래 정보가 자동으로 만들어지거나 전달됩니다.
     </p>
     <table>
       <thead>
@@ -130,9 +136,19 @@
       </thead>
       <tbody>
         <tr>
-          <td>익명 플레이어 ID, 서버의 우편 정보</td>
+          <td>플레이어 ID, 서버의 우편 정보</td>
           <td data-label="쓰는 곳">Unity Gaming Services</td>
           <td data-label="목적">이용자 구분, 공지와 우편 보상 전달</td>
+        </tr>
+        <tr>
+          <td>구글 계정으로 할 때만: Google Play 게임즈 플레이어 ID, 게임에서 쓰는 이름, 게임 진행 기록(레벨, 장비, 재화 등)</td>
+          <td data-label="쓰는 곳">Unity Gaming Services</td>
+          <td data-label="목적">로그인, 진행 기록 저장, 다른 기기에서 이어 하기</td>
+        </tr>
+        <tr>
+          <td>Google Play 게임즈 프로필(이름, 그림), 게임 이용 활동, 진단 정보</td>
+          <td data-label="쓰는 곳">Google Play 게임즈 서비스</td>
+          <td data-label="목적">구글 로그인, 인사 알림 표시, 서비스 분석과 개선</td>
         </tr>
         <tr>
           <td>광고 ID 등 기기 식별자, IP 주소로 짐작한 대략적인 위치, 앱 실행과 광고 상호작용, 진단 정보</td>
@@ -147,47 +163,64 @@
       </tbody>
     </table>
     <p>결제는 Google Play가 처리하며, 개발자는 카드 번호 같은 결제 수단 정보를 받지 않습니다.</p>
-    <p>게임 진행 기록(레벨, 장비 등)은 이용자의 기기 안에 저장됩니다.</p>
+    <h3>게임 진행 기록이 저장되는 곳</h3>
+    <ul>
+      <li><strong>게스트:</strong> 게임에서 쓰는 이름과 진행 기록은 이용자의 기기 안에 저장되며, 개발자의 서버로 보내지 않습니다.</li>
+      <li><strong>구글 계정:</strong> 기기와 서버(Unity Gaming Services)에 함께 저장됩니다. 개발자는 구글 계정의 이메일 주소와 비밀번호를 받지 않습니다.</li>
+    </ul>
+    <p>안드로이드의 백업을 켜 두었다면 기기 안의 기록이 이용자의 Google 계정 백업에도 들어갈 수 있습니다. 이 백업은 이용자가 기기 설정에서 관리하며 개발자는 볼 수 없습니다.</p>
 
     <h2>2. 정보를 함께 다루는 곳</h2>
     <ul>
       <li>Unity Technologies (Unity Gaming Services, Unity In-App Purchasing): <a href="https://unity.com/legal/game-player-and-app-user-privacy-policy" rel="noopener noreferrer">Unity 개인정보처리방침</a></li>
-      <li>Google (AdMob, Google Play 결제): <a href="https://policies.google.com/privacy?hl=ko" rel="noopener noreferrer">Google 개인정보처리방침</a></li>
+      <li>Google (Google Play 게임즈 서비스, AdMob, Google Play 결제): <a href="https://policies.google.com/privacy?hl=ko" rel="noopener noreferrer">Google 개인정보처리방침</a></li>
     </ul>
+    <p>정보는 이 회사들의 서버에 저장되며, 서버는 다른 나라에 있을 수 있습니다.</p>
 
-    <h2 id="delete">3. 데이터 삭제 요청과 보관 기간</h2>
-    <p>"원키 슬래시"의 데이터 삭제는 이렇게 요청합니다.</p>
+    <h2 id="delete">3. 계정과 데이터 삭제, 보관 기간</h2>
+    <p>소복의 게임 "원키 슬래시"의 계정과 데이터는 아래 두 가지 방법으로 지울 수 있습니다.</p>
+    <h3>게임에서 바로 지우기</h3>
     <ol>
-      <li>게임의 설정 화면에서 ID를 눌러 복사합니다.</li>
+      <li>게임의 설정에서 계정을 누릅니다.</li>
+      <li>계정 삭제를 누르고 한 번 더 확인합니다. 서버와 기기의 기록이 바로 지워지며 되돌릴 수 없습니다.</li>
+    </ol>
+    <h3>메일로 요청하기 (게임을 이미 지웠어도 됩니다)</h3>
+    <ol>
       <li>
-        제목을 "원키 슬래시 데이터 삭제 요청"으로 하고, 복사한 ID를 적어
-        <a href="mailto:tjsdnd02@gmail.com?subject=%EC%9B%90%ED%82%A4%20%EC%8A%AC%EB%9E%98%EC%8B%9C%20%EB%8D%B0%EC%9D%B4%ED%84%B0%20%EC%82%AD%EC%A0%9C%20%EC%9A%94%EC%B2%AD">tjsdnd02@gmail.com</a>으로 보냅니다.
+        제목을 "원키 슬래시 계정 삭제 요청"으로 해서
+        <a href="mailto:tjsdnd02@gmail.com?subject=%EC%9B%90%ED%82%A4%20%EC%8A%AC%EB%9E%98%EC%8B%9C%20%EA%B3%84%EC%A0%95%20%EC%82%AD%EC%A0%9C%20%EC%9A%94%EC%B2%AD">tjsdnd02@gmail.com</a>으로 보냅니다.
       </li>
-      <li>개발자가 요청을 받은 날부터 30일 안에 지우고 답장으로 알려 드립니다.</li>
+      <li>게임의 설정 화면에 있는 ID를 적습니다. 게임을 지워서 ID를 볼 수 없으면 게임에서 쓰던 이름, Google Play 게임즈 프로필 이름, 마지막으로 게임한 날을 적습니다.</li>
+      <li>본인 확인이 더 필요하면 답장으로 여쭙습니다. 개발자가 요청을 받은 날부터 30일 안에 지우고 답장으로 알려 드립니다.</li>
     </ol>
     <table>
       <thead>
-        <tr><th>정보</th><th>삭제 요청을 하면</th><th>보관 기간</th></tr>
+        <tr><th>정보</th><th>계정을 지우면</th><th>보관 기간</th></tr>
       </thead>
       <tbody>
         <tr>
-          <td>익명 플레이어 ID, 서버의 우편 정보</td>
-          <td data-label="삭제 요청을 하면">지웁니다</td>
-          <td data-label="보관 기간">삭제 요청을 처리할 때까지, 또는 게임 운영을 마칠 때까지</td>
+          <td>플레이어 ID, 서버의 우편 정보, 서버에 저장된 이름과 게임 진행 기록</td>
+          <td data-label="계정을 지우면">지웁니다</td>
+          <td data-label="보관 기간">계정을 지울 때까지, 또는 게임 운영을 마칠 때까지</td>
         </tr>
         <tr>
-          <td>기기 안의 게임 진행 기록</td>
-          <td data-label="삭제 요청을 하면">이용자가 게임을 지우면 함께 지워집니다</td>
-          <td data-label="보관 기간">게임을 지울 때까지</td>
+          <td>기기 안의 이름과 게임 진행 기록</td>
+          <td data-label="계정을 지우면">게임에서 계정을 삭제하거나 게임을 지우면 지워집니다</td>
+          <td data-label="보관 기간">계정을 삭제하거나 게임을 지울 때까지</td>
+        </tr>
+        <tr>
+          <td>Google Play 게임즈 프로필과 활동</td>
+          <td data-label="계정을 지우면">Google에 남습니다. 이용자가 <a href="https://play.google.com/games/profile" rel="noopener">Google Play 게임즈 프로필</a>에서 지울 수 있습니다</td>
+          <td data-label="보관 기간">Google의 방침에 따름</td>
         </tr>
         <tr>
           <td>구매 내역</td>
-          <td data-label="삭제 요청을 하면">Google Play와 Unity에 남을 수 있습니다</td>
+          <td data-label="계정을 지우면">Google Play와 Unity에 남을 수 있습니다</td>
           <td data-label="보관 기간">각 회사의 방침에 따름</td>
         </tr>
         <tr>
           <td>광고 관련 정보</td>
-          <td data-label="삭제 요청을 하면">Google에 남을 수 있습니다</td>
+          <td data-label="계정을 지우면">Google에 남을 수 있습니다</td>
           <td data-label="보관 기간">Google의 방침에 따름</td>
         </tr>
       </tbody>
